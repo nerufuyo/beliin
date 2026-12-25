@@ -1,17 +1,16 @@
-# beliin
+<img src=".github/banner.jpg" alt="Beliin, a shopping app, in six shades of its own blue" width="100%">
 
-A new Flutter project.
+# Beliin
 
-## Getting Started
+"Beliin" is casual Indonesian for "buy it for me". This is the opening of a Flutter shopping app with that idea: you pick, someone else does the carrying.
 
-This project is a starting point for a Flutter application.
+1. **Splash.** "Belanja lebih mudah, murah, dan cepat": shopping made easier, cheaper and faster
+2. **Intro 1.** Straight to your door. "Lewati" skips to the last intro
+3. **Intro 2.** Buy a lot at once, carry none of it
+4. **Intro 3.** Easy to use. The button changes from "Lanjut" (next) to "Mulai" (start)
 
-A few resources to get you started if this is your first Flutter project:
+The shelves are stocked for what comes after: 20 products with sizes, colors, stock and prices in rupiah in `lib/assets/jsons`, plus models and a repository class to read them.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+To walk through it: `flutter pub get`, then `flutter run`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# beliin
+**Where it stands:** a prototype. Sign in and home are empty pages for now, and the product data isn't connected to a screen. When you connect it, add the `jsons` folder to the paths in `lib/data/repository/repository.dart`.
